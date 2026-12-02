@@ -1,50 +1,81 @@
-# 🛡️ RodSense — Умный родительский контроль для Windows и macOS
+# RodSense — родительский контроль для Windows и macOS
 
 <p align="center">
-  <a href="https://github.com/turbocobra/rodsense-releases/issues"><b>Поддержка и предложения (GitHub Issues)</b></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Статус-Подготовка_релиза-blue" alt="Status" />
+  <a href="https://github.com/turbocobra/rodsense-releases/releases/latest"><img src="https://img.shields.io/github/v/release/turbocobra/rodsense-releases?display_name=tag&label=version" alt="Latest version" /></a>
+  <img src="https://img.shields.io/github/release-date/turbocobra/rodsense-releases?label=released" alt="Release date" />
+  <img src="https://img.shields.io/github/downloads/turbocobra/rodsense-releases/total?label=downloads" alt="Downloads" />
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-0078D6?logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/macOS-Apple%20Silicon%20(M1--M4)-000000?logo=apple&logoColor=white" alt="macOS" />
+  <img src="https://img.shields.io/badge/macOS-12%2B%20(M1--M4)-000000?logo=apple&logoColor=white" alt="macOS" />
 </p>
 
----
+**RodSense** — система баланса экранного времени и родительского контроля для домашнего компьютера: суточные лимиты, честная очередь между детьми, режим сна и защита от обхода. Работает локально на компьютере ребёнка, родитель управляет с веб-панели.
 
-**RodSense** — современная система родительского контроля и баланса экранного времени для персональных компьютеров. Помогает семьям договариваться об играх и учёбе без ссор и стресса.
-
-Этот репозиторий является официальным центром дистрибуции десктопного приложения RodSense для Windows и macOS.
+Этот репозиторий — официальный центр загрузок RodSense для Windows и macOS.
 
 ---
 
-## ⏳ Статус загрузки
+## Скачать
 
-В настоящий момент идёт подготовка новой сборки приложения.  
-Как только сборка будет опубликована, здесь появятся прямые ссылки на установщики для Windows и macOS.
+**Актуальная версия: [Releases → Latest](https://github.com/turbocobra/rodsense-releases/releases/latest)**
 
----
+| Платформа | Установщик |
+| --- | --- |
+| Windows 10 / 11 (64-bit) | [RodSense-latest.exe](https://github.com/turbocobra/rodsense-releases/releases/latest/download/RodSense-latest.exe) · [.msi](https://github.com/turbocobra/rodsense-releases/releases) |
+| macOS 12+ (Apple Silicon M1–M4) | [RodSense-latest.dmg](https://github.com/turbocobra/rodsense-releases/releases/latest/download/RodSense-latest.dmg) |
 
-## ✨ Возможности системы
-
-- ⏱️ **Честный баланс экранного времени**: суточные лимиты, умные перерывы и звуковые предупреждения перед завершением игры.
-- 👥 **Очередь игроков**: автоматическая передача хода между детьми по таймеру с защитой PIN-кодом.
-- 🌙 **Защита сна**: блокировка компьютера в часы ночного отдыха и режим тишины.
-- 🎙️ **Центр звуков**: приятные темы звукового оформления и возможность записи голоса родителя.
-- 🛡️ **Защита от обхода**: защита системных часов от перевода даты, контроль процессов и автозапуск.
+Родительская панель: [rodsense.ru](https://rodsense.ru).
 
 ---
 
-## 💻 Системные требования
+## Обновления
 
-- **Windows**: Windows 10 (версия 1903+) или Windows 11 (64-bit).
-- **macOS**: macOS 12 (Monterey) и новее (Apple Silicon M1/M2/M3/M4).
+Агент обновляется сам через встроенный механизм — вручную скачивать ничего не нужно. Файлы `latest.json`, `*.sig` и `SHA256SUMS.txt` в разделе Assets служебные: они используются механизмом фонового автообновления и не предназначены для ручной установки.
+
+В списке релизов остаются все версии, но файлы доступны только у актуальной. Устаревшие версии помечаются как снятые с публикации: это история изменений, а не точка загрузки. Причины такого ограничения — безопасность: неподдерживаемые сборки не должны ставиться на новые устройства.
+
+---
+
+## Возможности
+
+- **Лимиты экранного времени** — суточный лимит, перерывы, предупреждения перед завершением сессии.
+- **Очередь игроков** — автоматическая передача хода между детьми по таймеру, с подтверждением PIN-кодом.
+- **Режим сна** — блокировка компьютера в часы отдыха, отдельные шаблоны для будней и выходных.
+- **Бонусное время** — начисление по итогам договорённостей: учёба, домашние дела, спорт.
+- **Защита от обхода** — контроль системного времени, процессов и автозапуска; семейный DNS-фильтр.
+- **Веб-панель родителя** — статус устройства, очередь, события и удалённые изменения правил.
 
 ---
 
-## 💡 Обратная связь
+## Системные требования
 
-Если у вас есть пожелания, вопросы или идеи — создайте обращение во вкладке [**GitHub Issues**](https://github.com/turbocobra/rodsense-releases/issues).
+- **Windows**: Windows 10 (1903+) или Windows 11, 64-bit.
+- **macOS**: macOS 12 (Monterey) и новее, Apple Silicon (M1 / M2 / M3 / M4).
 
 ---
-© 2026 RodSense. Все права защищены.
+
+## Обратная связь
+
+Вопросы, ошибки и предложения — в [GitHub Issues](https://github.com/turbocobra/rodsense-releases/issues). Мы читаем каждое обращение.
+
+---
+
+## English
+
+**RodSense** is a parenting tool for screen-time balance and parental control on a home computer: daily limits, a fair queue between kids, sleep mode and tamper protection. It runs locally on the child's PC and is managed from the parent web panel.
+
+This repository is the official download hub for RodSense on Windows and macOS.
+
+**Download the current version: [Releases → Latest](https://github.com/turbocobra/rodsense-releases/releases/latest)**
+
+| Platform | Installer |
+| --- | --- |
+| Windows 10 / 11 (64-bit) | [RodSense-latest.exe](https://github.com/turbocobra/rodsense-releases/releases/latest/download/RodSense-latest.exe) |
+| macOS 12+ (Apple Silicon M1–M4) | [RodSense-latest.dmg](https://github.com/turbocobra/rodsense-releases/releases/latest/download/RodSense-latest.dmg) |
+
+The agent updates itself in the background. Files such as `latest.json`, `*.sig` and `SHA256SUMS.txt` in Assets are technical and used by the built-in auto-updater — you do not need to download them manually.
+
+Older releases stay in the list as a changelog, but their installers are removed on purpose so that only the supported build can be installed. Parent panel: [rodsense.ru](https://rodsense.ru).
+
+---
+
+© 2026 RodSense. Все права защищены. / All rights reserved.
